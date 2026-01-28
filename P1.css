@@ -1,0 +1,25 @@
+/*global css */
+#{
+    font-size: 30px;
+    font-weight: 500;
+}
+/*External css */
+h3{
+    color: blue;
+}
+/*Elemental sector */
+h4{
+    color: palegoldenrod;
+}
+/*class sector */
+.myclass{
+    color: darkorange;
+}
+/*id sector */
+#myid{
+    color: mediumpurple;
+}
+/* group sector */
+h5,p{
+    colour : maroon;
+}
